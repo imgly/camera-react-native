@@ -1,6 +1,10 @@
 {
   "name": "@imgly/camera-react-native",
-  "version": "1.79.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/imgly/ubq.git"
+  },
+  "version": "1.89.0-rc.1",
   "description": "Camera SDK for React Native - provide a versatile video camera to your users on iOS and Android.",
   "react-native": "index.js",
   "source": "index.js",
@@ -10,6 +14,8 @@
     "android",
     "ios",
     "IMGLYCameraModule.podspec",
+    "imgly_traits.rb",
+    "traits.json",
     "index.d.ts",
     "index.js",
     "README.md",
@@ -45,5 +51,8 @@
     "android": {
       "javaPackageName": "ly.img.camera.reactnative.module"
     }
+  },
+  "swiftpmConfig": {
+    "name": "CameraReactNative"
   }
 }
